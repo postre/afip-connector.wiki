@@ -1,6 +1,3 @@
-
-# AFIP - Connector
-
 **Libreria en PHP de conexión para los servicios de AFIP - Versión 1.0.0_beta**
 
 
