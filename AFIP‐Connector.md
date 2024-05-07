@@ -17,13 +17,3 @@ Con esta librería vas a poder consultar servicios de AFIP como:
 
 **No tenemos nada que ver con AFIP, solo quisimos aportar una herramienta a la comunidad.**
 
-
-## Licencia
-
-
-[![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
-
-
-## Author
-
-[@postre](https://www.github.com/postre)
