@@ -1,5 +1,7 @@
 **Libreria en PHP de conexión para los servicios de AFIP - Versión 1.0.0_beta**
 
+## ¿Que es AFIP-Connector
+**AFIP - Connector** es de uso libre y gratuito. Puedes utilizarla según tus necesidades, pero **toda acción realizada es tu responsabilidad**, y no nos hacemos responsables por el mal uso o resultados no deseados. Debes estudiar nuestra documentación así como la de AFIP y conocer el tipo de comprobante a emitir para cada emisor, servicio y receptor.
 
 Con esta librería vas a poder consultar servicios de AFIP como:
 - Consultar comprobantes emitidos
@@ -10,7 +12,7 @@ Con esta librería vas a poder consultar servicios de AFIP como:
 - Generar Comprobantes Electrónicos de AFIP (Facturas, notas de crédito y débito)
 - y más...
 
-**AFIP - Connector** es de uso libre y gratuito. Puedes utilizarla según tus necesidades, pero **toda acción realizada es tu responsabilidad**, y no nos hacemos responsables por el mal uso o resultados no deseados. Debes estudiar nuestra documentación así como la de AFIP y conocer el tipo de comprobante a emitir para cada emisor, servicio y receptor.
+
 
 No tenemos nada que ver con AFIP, solo quisimos aportar una herramienta a la comunidad.
 
