@@ -38,4 +38,4 @@ una vez generado el **crt** y cargado en AFIP tenes que autorizar los servicios 
 - ws_sr_padron_a4 (Próximamente)
 - wsfex (Próximamente)
 
-una vez que tengas esto y descargado el **crt** pegas el **crt** y el **key** con los nombres **homo.crt** y **homo.key**  en la carpeta cert.
+una vez que tengas esto y descargado el **crt** pegas el **crt** y el **key** con los nombres **homo.crt** y **homo.key**  en la carpeta **cert** que se instala con el proyecto.
