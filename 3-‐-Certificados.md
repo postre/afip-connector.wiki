@@ -3,7 +3,7 @@
 Primero hay que adherirse al WSASS (Autogestión
 de certificados para Servicios Web en los ambientes de homologación) mediante el administrador de relaciones de clave fiscal.
 
-Dejo un pequeño documento provisto por AFIP que explica [Cómo adherirse al WSASS mediante el Administrador de Relaciones de Clave Fiscal](https://www.afip.gob.ar/ws/WSASS/WSASS_como_adherirse.pdf){target="_blank"}
+Dejo un pequeño documento provisto por AFIP que explica [Cómo adherirse al WSASS mediante el Administrador de Relaciones de Clave Fiscal](https://www.afip.gob.ar/ws/WSASS/WSASS_como_adherirse.pdf)
 
 Luego tenes que generar los certificados propiamente dichos, para esto necesitas tener OpenSSL en tu maquina, y correr los siguientes comandos en una **terminal**
 
