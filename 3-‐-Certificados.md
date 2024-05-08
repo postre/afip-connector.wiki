@@ -48,5 +48,18 @@ El proceso en local es similar al de homologación, pero cambia a la hora de ent
 
 Una vez que obtengas los **crt** y **key** los pones en la carpeta cert con los nombres **prod.crt** y **prod.key**
 
+### Conclusión
+
+la carpeta cert debe quedarte asi:
+```md
+Cert
+├── homo.crt
+├── homo.key
+├── prod.crt
+└── prod.key
+```
+
+Mas adelante veremos como indicarn en tiempo de ejecución el cert, el key, el cuit y demas, pero esta es la configuracion básica. 
+
 ### Referencia
 <a href="https://www.afip.gob.ar/ws/documentacion/certificados.asp" target="_blank">https://www.afip.gob.ar/ws/documentacion/certificados.asp</a>
