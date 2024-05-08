@@ -8,3 +8,5 @@
 ## Author
 
 [@postre](https://www.github.com/postre)
+
+[![Github All Releases](https://img.shields.io/github/downloads/postre/afip-connector/total.svg)]()
