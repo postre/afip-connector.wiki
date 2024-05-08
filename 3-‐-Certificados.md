@@ -41,3 +41,11 @@ una vez generado el **crt** y cargado en AFIP tenes que autorizar los servicios 
 una vez que tengas esto y descargado el **crt** pegas el **crt** y el **key** con los nombres **homo.crt** y **homo.key**  en la carpeta **cert** que se instala con el proyecto.
 
 ### Generar Certificados de Producción
+
+El proceso el local es similar, al de homologaciñon, pero cambia a la hora de entrar a la pagina de AFIP
+- [Delegación de Webservices AFIP con el Administrador de Relaciones](https://www.afip.gob.ar/ws/WSAA/ADMINREL.DelegarWS.pdf)
+- [Generación de Certificados Digitales para Utilización con Webservices AFIP](https://www.afip.gob.ar/ws/WSAA/WSAA.ObtenerCertificado.pdf)
+
+
+### Referencia
+https://www.afip.gob.ar/ws/documentacion/certificados.asp
