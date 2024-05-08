@@ -59,7 +59,7 @@ cert
 └── prod.key
 ```
 
-Mas adelante veremos como indicarn en tiempo de ejecución el cert, el key, el cuit y demas, pero esta es la configuracion básica. 
+Mas adelante veremos como indicar, en tiempo de ejecución el cert, el key, el cuit y demas pero esta es la configuracion básica. 
 
 ### Referencia
 <a href="https://www.afip.gob.ar/ws/documentacion/certificados.asp" target="_blank">https://www.afip.gob.ar/ws/documentacion/certificados.asp</a>
