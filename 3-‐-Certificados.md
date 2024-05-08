@@ -50,7 +50,7 @@ Una vez que obtengas los **crt** y **key** los pones en la carpeta cert con los 
 
 ### Conclusión
 
-la carpeta cert debe quedarte asi:
+la carpeta **cert** debe quedarte asi:
 ```md
 cert
 ├── homo.crt
