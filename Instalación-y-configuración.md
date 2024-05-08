@@ -24,12 +24,13 @@ tu-proyecto
 ├── examples
 ├── wsdl
 ├── xml
-└── .env_example
+└── .AfipConnector_example
 ```
 - **AfipConnector**: Contiene la librería en si y el autoload.php
 - **cert**: aca tenes que poner los certificados.  
 - **examples**: ejemplos funcionales de cada servicio
 - **wsdl**: archivos de AFIP
 - **xml**: acá se crearan subcarpetas con los xml de transacciones por punto de venta y servicio
+- **.AfipConnector_example**: archivo de configuración
 
 
