@@ -25,7 +25,7 @@ openssl req -new -key \ruta\de\salida\nombre.key -subj "/C=AR/O=TUEMPRESA S.R.L.
 
 - **\ruta\de\salida\nombre.key**: ruta al archivo key generado anteriormente
 - **TUEMPRESA S.R.L.**: cambiar por nombre de la empresa o tiráte una magia
-- **nombre_para _identificarlo**: aca tambien magia, pero lo vas a necesitar cuando agregues un servicio a este certificado.
+- **nombre_para _identificarlo**: aca también magia, pero lo vas a necesitar cuando agregues un servicio a este certificado en la pagina de AFIP.
 - **\ruta\de\salida\nombre.csr**: ruta donde va a generarse el archivo csr
 
 Una vez que tengas esto podes seguir el [Manual del usuario del WSASS (PDF)](https://www.afip.gob.ar/ws/WSASS/WSASS_manual.pdf), aca te explica como cargar el **csr** generado en afip para generar el **crt**
