@@ -52,7 +52,7 @@ Una vez que obtengas los **crt** y **key** los pones en la carpeta cert con los 
 
 la carpeta cert debe quedarte asi:
 ```md
-Cert
+cert
 ├── homo.crt
 ├── homo.key
 ├── prod.crt
