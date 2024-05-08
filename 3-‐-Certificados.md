@@ -48,4 +48,4 @@ El proceso en local es similar al de homologación, pero cambia a la hora de ent
 
 
 ### Referencia
-https://www.afip.gob.ar/ws/documentacion/certificados.asp
+<a href="https://www.afip.gob.ar/ws/documentacion/certificados.asp" target="_blank">https://www.afip.gob.ar/ws/documentacion/certificados.asp</a>
