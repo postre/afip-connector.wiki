@@ -46,6 +46,7 @@ El proceso en local es similar al de homologación, pero cambia a la hora de ent
 - [Delegación de Webservices AFIP con el Administrador de Relaciones](https://www.afip.gob.ar/ws/WSAA/ADMINREL.DelegarWS.pdf)
 - [Generación de Certificados Digitales para Utilización con Webservices AFIP](https://www.afip.gob.ar/ws/WSAA/WSAA.ObtenerCertificado.pdf)
 
+Una vez que obtengas los **crt** y **key** los pones en la carpeta cert con los nombres **prod.crt** y **prod.key**
 
 ### Referencia
 <a href="https://www.afip.gob.ar/ws/documentacion/certificados.asp" target="_blank">https://www.afip.gob.ar/ws/documentacion/certificados.asp</a>
