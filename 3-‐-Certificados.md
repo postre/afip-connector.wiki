@@ -42,7 +42,7 @@ una vez que tengas esto y descargado el **crt** pegas el **crt** y el **key** co
 
 ### Generar Certificados de Producción
 
-El proceso el local es similar, al de homologaciñon, pero cambia a la hora de entrar a la pagina de AFIP
+El proceso el local es similar, al de homologación, pero cambia a la hora de entrar a la pagina de AFIP
 - [Delegación de Webservices AFIP con el Administrador de Relaciones](https://www.afip.gob.ar/ws/WSAA/ADMINREL.DelegarWS.pdf)
 - [Generación de Certificados Digitales para Utilización con Webservices AFIP](https://www.afip.gob.ar/ws/WSAA/WSAA.ObtenerCertificado.pdf)
 
